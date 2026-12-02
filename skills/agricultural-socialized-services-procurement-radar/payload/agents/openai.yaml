@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农业社会化服务招投标商机雷达"
+display_name_en: "Agricultural Socialized Services Procurement Radar"
+short_description: "查询生产托管、农机作业、耕种防收及统防统治服务商机"
+description: "查询农业社会化服务招采线索，按农业生产服务对象和作业责任区分耕整、播育、施肥植保、收获、秸秆处理、烘干及全程托管，并排除农资农机孤立采购、土地流转、劳务派遣、设施管护和纯补贴政策公告；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-socialized-services-procurement-radar 查询农业社会化服务商机，并保留作物、面积、服务环节、农时、投入品责任、验收和费用口径的核验状态。"
+examples_zh:
+  - "查全国近30天农业社会化服务项目，先看第1页。"
+  - "查河南农业生产托管、农机作业、统防统治和粮食烘干服务商机。"
+  - "分析近6个月农业社会化服务中标线索，说明作物、面积、环节和费用口径。"
+examples_en:
+  - "Find nationwide agricultural socialized service tenders from the past 30 days, starting with page one."
+  - "Find production trusteeship, machinery operation, pest control and grain drying services in Henan."
+  - "Analyze six months of agricultural service awards and state crop, area, service stage and amount bases."
+interface:
+  display_name: "农业社会化服务招投标商机雷达"
+  short_description: "查询生产托管、农机作业、耕种防收及统防统治服务商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-socialized-services-procurement-radar 查询农业社会化服务商机。"
